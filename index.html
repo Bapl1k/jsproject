@@ -1,36 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Вход — Диполь</title>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/admin.css">
-<link rel="stylesheet" href="assets/login.css">
-</head>
-<body>
-<main class="login-wrap">
-  <div class="login">
-    <div class="login__logo">ДИПОЛЬ</div>
-    <div class="login__sub">Панель управления сайтом</div>
-
-    <form method="post" action="index.html" autocomplete="on" novalidate data-login-form>
-      <div class="f">
-        <label class="f__label" for="login">E-mail</label>
-        <input class="f__input" id="login" name="login" type="email" autocomplete="username" placeholder="jsproject@gmail.com" required autofocus>
-      </div>
-      <div class="f">
-        <label class="f__label" for="password">Пароль</label>
-        <input class="f__input" id="password" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required>
-      </div>
-      <button class="btn btn--primary btn--block" type="submit">Войти</button>
-      <p class="login-message" data-login-message role="status" aria-live="polite" aria-atomic="true" hidden></p>
-    </form>
-
-    <div class="login__note">Доступ только для сотрудников. Если забыли пароль, то обратитесь к разработчикам.</div>
-  </div>
-</main>
-<script src="assets/login.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="refresh" content="0; url=./native/" />
+    <title>Диполь — учебный проект формы входа</title>
+    <link rel="icon" href="./native/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./native/styles.css" />
+  </head>
+  <body>
+    <main class="page-main">
+      <section class="login-card">
+        <p class="login-card__eyebrow">Учебный проект</p>
+        <h1 class="login-card__title">Открываем форму входа…</h1>
+        <p class="login-card__lead">Если переход не произошёл автоматически, нажмите кнопку ниже.</p>
+        <p style="margin-top: 20px">
+          <a class="submit-btn" href="./native/">Открыть нативную версию</a>
+        </p>
+      </section>
+    </main>
+  </body>
 </html>

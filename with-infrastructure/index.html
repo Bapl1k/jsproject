@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Учебная форма входа в панель управления сайтом «Диполь»." />
+    <meta name="theme-color" content="#0f2b46" />
+    <title>Вход — Диполь</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="snowflakes" aria-hidden="true">
+      <span>❄</span><span>❄</span><span>❅</span><span>❄</span><span>❅</span><span>❄</span>
+      <span>❄</span><span>❅</span><span>❄</span><span>❅</span><span>❄</span><span>❄</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#login-form" aria-label="Диполь — перейти к форме входа">
+        <span class="brand__mark" aria-hidden="true">Д</span>
+        <span class="brand__text">
+          <span class="brand__name">ДИПОЛЬ</span>
+          <span class="brand__tagline">сервисный центр</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link" href="#login-form">Войти</a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="login-card" aria-labelledby="login-title">
+        <div class="login-card__heading">
+          <p class="login-card__eyebrow">Панель управления сайтом</p>
+          <h1 class="login-card__title" id="login-title">С возвращением!</h1>
+          <p class="login-card__lead">
+            Войдите в аккаунт, чтобы управлять новостями и контентом «Диполя».
+          </p>
+        </div>
+
+        <div class="social-login" role="group" aria-label="Вход через соцсети">
+          <button class="social-btn" type="button" data-provider="VK">
+            <span class="social-btn__logo social-btn__logo--vk" aria-hidden="true">VK</span>
+            <span>VK ID</span>
+          </button>
+          <button class="social-btn" type="button" data-provider="Яндекс">
+            <span class="social-btn__logo social-btn__logo--ya" aria-hidden="true">Я</span>
+            <span>Яндекс</span>
+          </button>
+          <button class="social-btn" type="button" data-provider="Google">
+            <span class="social-btn__logo social-btn__logo--google" aria-hidden="true">G</span>
+            <span>Google</span>
+          </button>
+        </div>
+
+        <div class="divider" role="presentation"><span>или по e-mail</span></div>
+
+        <form id="login-form" novalidate autocomplete="on">
+          <div class="form-field">
+            <label class="form-field__label" for="login">E-mail</label>
+            <div class="input-shell">
+              <svg
+                class="input-shell__icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="3"></rect>
+                <path d="m4 7 8 6 8-6"></path>
+              </svg>
+              <input
+                class="form-input"
+                id="login"
+                name="login"
+                type="email"
+                inputmode="email"
+                autocomplete="username"
+                spellcheck="false"
+                maxlength="254"
+                placeholder="name@example.com"
+                aria-describedby="login-error"
+                required
+                autofocus
+              />
+            </div>
+            <p class="field-error" id="login-error" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <div class="form-field__top">
+              <label class="form-field__label" for="password">Пароль</label>
+              <button
+                class="password-toggle"
+                type="button"
+                data-toggle-password
+                aria-controls="password"
+                aria-pressed="false"
+              >
+                Показать
+              </button>
+            </div>
+            <div class="input-shell">
+              <svg
+                class="input-shell__icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <rect x="5" y="10" width="14" height="10" rx="3"></rect>
+                <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+              </svg>
+              <input
+                class="form-input"
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                minlength="6"
+                maxlength="32"
+                placeholder="Минимум 6 символов"
+                aria-describedby="password-error"
+                required
+              />
+            </div>
+            <p class="field-error" id="password-error" hidden></p>
+          </div>
+
+          <label class="remember" for="remember">
+            <input class="remember__input" id="remember" name="remember" type="checkbox" />
+            <span class="remember__mark" aria-hidden="true"></span>
+            <span>Сохранять сессию</span>
+          </label>
+
+          <button class="submit-btn" type="submit">
+            <span>Войти</span>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </button>
+
+          <p
+            class="login-message"
+            id="login-message"
+            data-login-message
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          ></p>
+        </form>
+
+        <p class="login-card__note">
+          Доступ только для сотрудников. Если забыли пароль, то обратитесь к разработчикам.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 «Диполь». Учебный проект по разработке интерфейсов.</p>
+      <p class="site-footer__meta">Форма входа · TypeScript и Vite</p>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
