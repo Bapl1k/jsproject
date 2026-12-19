@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Вход — Диполь</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/admin.css">
+</head>
+<body>
+<div class="login-wrap">
+  <div class="login">
+    <div class="login__logo">ДИПОЛЬ</div>
+    <div class="login__sub">Панель управления сайтом</div>
+
+    <form method="post" action="index.html" autocomplete="on" data-login-form>
+      <div class="f">
+        <label class="f__label" for="login">E-mail</label>
+        <input class="f__input" id="login" name="login" type="email" placeholder="admin@dipol-perm.ru" required autofocus>
+      </div>
+      <div class="f">
+        <label class="f__label" for="password">Пароль</label>
+        <input class="f__input" id="password" name="password" type="password" placeholder="••••••••" required>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit">Войти</button>
+    </form>
+
+    <div class="login__note">Доступ только для сотрудников. Если забыли пароль — обратитесь к администратору сайта.</div>
+  </div>
+</div>
+<script src="assets/login.js"></script>
+</body>
+</html>
