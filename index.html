@@ -7,28 +7,30 @@
 <title>Вход — Диполь</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/admin.css">
+<link rel="stylesheet" href="assets/login.css">
 </head>
 <body>
-<div class="login-wrap">
+<main class="login-wrap">
   <div class="login">
     <div class="login__logo">ДИПОЛЬ</div>
     <div class="login__sub">Панель управления сайтом</div>
 
-    <form method="post" action="index.html" autocomplete="on" data-login-form>
+    <form method="post" action="index.html" autocomplete="on" novalidate data-login-form>
       <div class="f">
         <label class="f__label" for="login">E-mail</label>
-        <input class="f__input" id="login" name="login" type="email" placeholder="admin@dipol-perm.ru" required autofocus>
+        <input class="f__input" id="login" name="login" type="email" autocomplete="username" placeholder="jsproject@gmail.com" required autofocus>
       </div>
       <div class="f">
         <label class="f__label" for="password">Пароль</label>
-        <input class="f__input" id="password" name="password" type="password" placeholder="••••••••" required>
+        <input class="f__input" id="password" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required>
       </div>
       <button class="btn btn--primary btn--block" type="submit">Войти</button>
+      <p class="login-message" data-login-message role="status" aria-live="polite" aria-atomic="true" hidden></p>
     </form>
 
     <div class="login__note">Доступ только для сотрудников. Если забыли пароль — обратитесь к администратору сайта.</div>
   </div>
-</div>
+</main>
 <script src="assets/login.js"></script>
 </body>
 </html>

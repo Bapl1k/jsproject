@@ -1,0 +1,59 @@
+/* Сообщение о результате входа и отклик полей/кнопки. */
+.login-message {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  animation: login-message-in 0.2s ease-out;
+}
+
+.login-message[hidden] {
+  display: none;
+}
+
+.login-message--error {
+  color: var(--danger);
+  background: #fdecec;
+  border-color: #f3c8c8;
+}
+
+.login-message--success {
+  color: #2e7d57;
+  background: #e7f4ec;
+  border-color: #cfe9d8;
+}
+
+.f__input,
+.btn {
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.f__input:focus {
+  box-shadow: 0 0 0 3px rgba(11, 124, 134, 0.14);
+}
+
+@keyframes login-message-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-message {
+    animation: none;
+  }
+
+  .f__input,
+  .btn {
+    transition: none;
+  }
+}
